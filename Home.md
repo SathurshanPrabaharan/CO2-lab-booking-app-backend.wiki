@@ -2,11 +2,11 @@
 ## GitHub: [Computer lab 2 Booking System](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend)
 ## Jira: [Luminaria](https://luminaria.atlassian.net/jira/software/projects/LAB/boards/3/backlog )
 
-Group Name: Luminaria
+###  Group Name: Luminaria
 
-Duration of the Task: 
+### Duration of the Task: 
 
-Description: The Computer Lab 2 Booking System is designed to streamline the reservation process for Lab 2, ensuring efficient management of resources and reducing scheduling conflicts. The system provides an intuitive interface for users to book the lab for various academic and research purposes
+### Description: The Computer Lab 2 Booking System is designed to streamline the reservation process for Lab 2, ensuring efficient management of resources and reducing scheduling conflicts. The system provides an intuitive interface for users to book the lab for various academic and research purposes
 
 
 1. [ER, User case diagram ](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend/wiki/ER-,-Use-Case-,-Activity,-Sequence-Diagrams)
@@ -17,13 +17,13 @@ Description: The Computer Lab 2 Booking System is designed to streamline the res
 6. [User Guide for the System](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend/wiki/User-Guide-for-the-System)
 
  
-**Mission**: To provide an efficient and user-friendly platform for booking Computer Lab 2, facilitating smooth scheduling and optimal use of resources for academic and research activities.
+### Mission: To provide an efficient and user-friendly platform for booking Computer Lab 2, facilitating smooth scheduling and optimal use of resources for academic and research activities.
 
-**Vision**: To be the leading system for managing computer lab reservations, known for its reliability, ease of use, and ability to meet the diverse needs of students, faculty, and staff.
+### Vision: To be the leading system for managing computer lab reservations, known for its reliability, ease of use, and ability to meet the diverse needs of students, faculty, and staff.
 
-Stakeholders:
+### Stakeholders:
 
-Key Features:
+### Key Features:
 
 * User Authentication: Secure login system for students, faculty, and staff to access the booking system.
 * Real-Time Availability: Up-to-date calendar showing available slots for Lab 2, allowing users to see and book open times quickly.
