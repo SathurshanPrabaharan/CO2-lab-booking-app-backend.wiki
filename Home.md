@@ -6,7 +6,8 @@
 
 ### Duration of the Task: 
 
-### Description: The Computer Lab 2 Booking System is designed to streamline the reservation process for Lab 2, ensuring efficient management of resources and reducing scheduling conflicts. The system provides an intuitive interface for users to book the lab for various academic and research purposes
+### Description: 
+The Computer Lab 2 Booking System is designed to streamline the reservation process for Lab 2, ensuring efficient management of resources and reducing scheduling conflicts. The system provides an intuitive interface for users to book the lab for various academic and research purposes
 
 
 1. [ER, User case diagram ](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend/wiki/ER-,-Use-Case-,-Activity,-Sequence-Diagrams)
@@ -17,9 +18,11 @@
 6. [User Guide for the System](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend/wiki/User-Guide-for-the-System)
 
  
-### Mission: To provide an efficient and user-friendly platform for booking Computer Lab 2, facilitating smooth scheduling and optimal use of resources for academic and research activities.
+### Mission: 
+To provide an efficient and user-friendly platform for booking Computer Lab 2, facilitating smooth scheduling and optimal use of resources for academic and research activities.
 
-### Vision: To be the leading system for managing computer lab reservations, known for its reliability, ease of use, and ability to meet the diverse needs of students, faculty, and staff.
+### Vision: 
+To be the leading system for managing computer lab reservations, known for its reliability, ease of use, and ability to meet the diverse needs of students, faculty, and staff.
 
 ### Stakeholders:
 
