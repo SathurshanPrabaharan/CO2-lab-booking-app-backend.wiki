@@ -35,4 +35,26 @@
 ![008_Remove_Privilege](https://github.com/user-attachments/assets/2c88e0c1-f063-4dd0-b9a8-902002e6f412)
 
 
+## Role Privileges
+
+1. Create User Role Privilige
+
+![001_Create_User_Role_Privilige](https://github.com/user-attachments/assets/583185a6-9ac0-44fe-b31d-85a47f44e980)
+
+2. Get Role Privilege List
+
+![002_Get_Role_Privilege_List](https://github.com/user-attachments/assets/8ec1dbfc-6ac6-4d5d-a54f-ac541a8b3fa3)
+
+
+3. Get Role Privilege Details
+
+![003_Get_Role_Privilege_Details](https://github.com/user-attachments/assets/7c345e03-fb2d-4907-b200-1fbfdb05efad)
+
+4. Update Role Privilege
+
+![004_Update_Role_Privilege](https://github.com/user-attachments/assets/652cf20e-2038-432a-8911-1b0b8c3879d2)
+
+
+5. Archive Role Privilege
+![005_Archive_Role_Privilege](https://github.com/user-attachments/assets/696b9fdf-85f2-4a48-ba23-50bb23f9f990)
 
