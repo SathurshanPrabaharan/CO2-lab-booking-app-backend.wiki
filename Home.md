@@ -25,21 +25,36 @@ Stakeholders:
 
 Key Features:
 
-### Technologies Used: 
+### Technologies and Tools Used: 
 
-Timeline:
+* Operating Systems: Windows
+* Frontend: React JS
+* Backend: Java Spring Boot (microservices architecture)
+* Database: MySQL
+* Authentication: Microsoft Entra ID (formerly Azure Active Directory)
+* IDE: Visual Studio Code (Frontend), IntelliJ IDEA (Backend)
+* Version Control: Git
+* CI/CD: GitHub Actions
+* Deployment: Azure Cloud
 
-Planning:
+* Project Management: JIRA
+* Communication: WhatsApp, Google Meet
+
+
+
+### Timeline:
+
+Planning: Defining project goals, scope, and schedule.
 
 Requirement Gathering: 
 
-Designing: 
+Designing: Defining project goals, scope, and schedule
 
-Development Phase: 
+Development Phase: Coding the core functionalities and developing features iteratively.
 
-Testing Phase: 
+Testing Phase: Conducting unit, integration, and system testing.
 
-Deployment and Review: 
+Deployment and Review: Deploying the system incrementally to ensure stability and performance.
 
 This system effectively manages the Computer lab 2 booking tasks.
 
