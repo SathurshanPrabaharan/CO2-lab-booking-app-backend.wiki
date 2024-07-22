@@ -1,8 +1,6 @@
 # Computer Lab 2 Booking System
-## GitHub:
-[Computer lab 2 Booking System](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend)
-## Jira: 
-[Luminaria](https://luminaria.atlassian.net/jira/software/projects/LAB/boards/3/backlog )
+## GitHub: [Computer lab 2 Booking System](https://github.com/SathurshanPrabaharan/CO2-lab-booking-app-backend)
+## Jira: [Luminaria](https://luminaria.atlassian.net/jira/software/projects/LAB/boards/3/backlog )
 
 ###  Group Name: Luminaria
 
