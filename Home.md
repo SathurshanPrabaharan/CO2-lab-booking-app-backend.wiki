@@ -58,19 +58,8 @@ To be the leading system for managing computer lab reservations, known for its r
 
 ### Timeline:
 
-* Planning: Defining project goals, scope, and schedule.
+![image](https://github.com/user-attachments/assets/a8580a5a-0af1-4186-8c5a-c5e40e56951e)
 
-* Requirement Gathering: 
-
-* Designing: Defining project goals, scope, and schedule
-
-* Development Phase: Coding the core functionalities and developing features iteratively.
-
-* Testing Phase: Conducting unit, integration, and system testing.
-
-* Deployment and Review: Deploying the system incrementally to ensure stability and performance.
-
-This system effectively manages the Computer lab 2 booking tasks.
 
 
 
